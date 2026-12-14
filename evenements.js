@@ -41,7 +41,7 @@ Ce projet a consisté en l’installation de bornes-fontaines et de points d’a
 À travers cette initiative, l’association contribue à l’amélioration des conditions de vie des habitants, à la prévention des maladies liées à l’eau insalubre et au renforcement du bien-être des communautés bénéficiaires.
 Cette action témoigne de l’engagement de l’APA en faveur de la solidarité, de la coopération et du développement durable.`,
     dossier: "photos/",
-    medias: ["1.jpg", "2.jpg", "3.jpg"]
+    medias: ["1.jpg", "2.jpg", "3.jpg", "5.jpg", "4.mp4"]
   }
 ];
 
