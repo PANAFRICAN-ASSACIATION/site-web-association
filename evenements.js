@@ -1,0 +1,81 @@
+/* ============================================================
+   LISTE DES ÉVÉNEMENTS — seul fichier à modifier pour en ajouter
+   - date : AAAA-MM-JJ (le plus récent s'affiche en premier, l'ordre ici n'importe pas)
+   - dossier : dossier où sont rangées les photos/vidéos (finir par /)
+   - medias : noms EXACTS des fichiers (minuscules, sans accent ni espace)
+       "photo01.jpg"            -> photo
+       "video1.mp4"             -> vidéo (petite, < 25 Mo)
+       "youtube:ID_DE_LA_VIDEO" -> vidéo YouTube (recommandé pour les longues vidéos)
+   ============================================================ */
+const EVENEMENTS = [
+  {
+    titre: "Titre de l’événement 1",
+    date: "2026-11-15",
+    lieu: "Château-Thierry",
+    description: "Description de l’événement 1 : ce qui s’est passé, qui a participé, le bilan.",
+    dossier: "evenements/evt1/",
+    medias: ["photo01.jpg", "photo02.jpg", "photo03.jpg", "photo04.jpg"]
+  },
+  {
+    titre: "Titre de l’événement 2",
+    date: "2026-09-20",
+    lieu: "Château-Thierry",
+    description: "Description de l’événement 2.",
+    dossier: "evenements/evt2/",
+    medias: ["photo01.jpg", "photo02.jpg", "photo03.jpg"]
+  },
+  {
+    titre: "Titre de l’événement 3",
+    date: "2026-06-12",
+    lieu: "Château-Thierry",
+    description: "Description de l’événement 3.",
+    dossier: "evenements/evt3/",
+    medias: ["photo01.jpg", "photo02.jpg"]
+  },
+  {
+    titre: "Titre de l’événement 4",
+    date: "2026-03-08",
+    lieu: "Château-Thierry",
+    description: "Description de l’événement 4.",
+    dossier: "evenements/evt4/",
+    medias: ["photo01.jpg", "photo02.jpg"]
+  }
+];
+
+/* ---------- Fonctions communes (ne pas modifier) ---------- */
+function fmtDate(d) {
+  return new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+}
+function evenementsTries() {
+  return EVENEMENTS.slice().sort(function (a, b) { return b.date.localeCompare(a.date); });
+}
+function estPhoto(m) {
+  return !m.startsWith("youtube:") && !/\.(mp4|webm|mov)$/i.test(m);
+}
+function creerMedia(e, m) {
+  if (m.startsWith("youtube:")) {
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube.com/embed/" + m.slice(8);
+    f.title = e.titre; f.loading = "lazy"; f.allowFullscreen = true;
+    return f;
+  }
+  if (/\.(mp4|webm|mov)$/i.test(m)) {
+    var v = document.createElement("video");
+    v.src = e.dossier + m; v.controls = true; v.preload = "metadata";
+    return v;
+  }
+  var i = document.createElement("img");
+  i.src = e.dossier + m; i.alt = e.titre; i.loading = "lazy";
+  return i;
+}
+function creerEntete(e) {
+  var frag = document.createDocumentFragment();
+  var s = document.createElement("small");
+  s.textContent = fmtDate(e.date) + (e.lieu ? " · " + e.lieu : "");
+  var h = document.createElement("h3");
+  h.textContent = e.titre;
+  var p = document.createElement("p");
+  p.textContent = e.description;
+  frag.append(s, h, p);
+  return frag;
+}
