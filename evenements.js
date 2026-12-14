@@ -17,12 +17,12 @@ const EVENEMENTS = [
     medias: ["photo01.jpg", "photo02.jpg", "photo03.jpg", "photo04.jpg"]
   },
   {
-    titre: "Titre de l’événement 2",
+    titre: "Un goûter musical à Castel Repos – Château-Thierry",
     date: "2026-09-20",
     lieu: "Château-Thierry",
-    description: "Description de l’événement 2.",
-    dossier: "evenements/evt2/",
-    medias: ["photo01.jpg", "photo02.jpg", "photo03.jpg"]
+    description: `L'Association Panafricaine a organisé un moment convivial et chaleureux à la maison de retraite Castel Repos, à Château-Thierry, dans l'Aisne. Autour d'un goûter musical, résidents et participants ont partagé un instant de joie, de musique et de convivialité. Cette initiative témoigne de notre engagement en faveur du lien social, du partage intergénérationnel et de la solidarité envers nos aînés.`,
+    dossier: "photos/",
+    medias: ["mdr1.jpg", "mdr2.jpg", "mdr3.jpg", "mdr.mp4"]
   },
   {
     titre: "Construction de latrines dans une école en RDC",
