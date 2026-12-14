@@ -28,8 +28,8 @@ const EVENEMENTS = [
     titre: "Construction de latrines dans une école en RDC",
     date: "2026-06-12",
     lieu: "République Démocratique du CONGO",
-    description: `Dans le cadre de son engagement pour l'amélioration des conditions de vie et d'éducation, l'Association Panafricaine a mené une action de construction de latrines au sein d'une école en République démocratique du Congo (RDC). Cette initiative vise à offrir aux élèves un environnement scolaire plus sain, digne et favorable à leur réussite, tout en contribuant à l'amélioration de l'hygiène et de la santé en milieu scolaire.`,
-    dossier: "photo/",
+    description:`Dans le cadre de son engagement pour l'amélioration des conditions de vie et d'éducation, l'Association Panafricaine a mené une action de construction de latrines au sein d'une école en République démocratique du Congo (RDC). Cette initiative vise à offrir aux élèves un environnement scolaire plus sain, digne et favorable à leur réussite, tout en contribuant à l'amélioration de l'hygiène et de la santé en milieu scolaire.`,
+    dossier: "photos/",
     medias: ["6.jpg", "7.jpg"]
   },
   {
