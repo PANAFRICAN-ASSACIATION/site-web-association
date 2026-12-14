@@ -9,12 +9,12 @@
    ============================================================ */
 const EVENEMENTS = [
   {
-    titre: "Titre de l’événement 1",
+    titre: "L'Association Panafricaine au Village associatif de Château-Thierry",
     date: "2026-11-15",
     lieu: "Château-Thierry",
-    description: "Description de l’événement 1 : ce qui s’est passé, qui a participé, le bilan.",
-    dossier: "evenements/evt1/",
-    medias: ["photo01.jpg", "photo02.jpg", "photo03.jpg", "photo04.jpg"]
+    description: `L'Association Panafricaine a une nouvelle fois répondu présente lors du Village associatif organisé au Palais des Sports de Château-Thierry. À cette occasion, elle a fait découvrir la richesse de la culture africaine à travers une belle démonstration de danse traditionnelle, offrant au public un moment de partage, de joie et de convivialité. Une belle mise en valeur de la diversité culturelle et du vivre-ensemble au service des habitants du territoire. Félicitations à tous les participants et un grand merci au président Nono N'Goma pour son engagement.`,
+    dossier: "photos/",
+    medias: ["va1.jpg", "va2.jpg", "va3.jpg",]
   },
   {
     titre: "Un goûter musical à Castel Repos – Château-Thierry",
