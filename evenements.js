@@ -33,16 +33,13 @@ const EVENEMENTS = [
     medias: ["photo01.jpg", "photo02.jpg"]
   },
   {
-    titre: "Borne-fontaine et points d'aductions d'eaux en RDC",
+    titre: "Borne-fontaine et points d'aductions d'eau en RDC",
     date: "2026-03-08",
     lieu: "République Démocratique du CONGO",
-    description: "Dans le cadre de ses actions de solidarité et de développement, l’Association Panafricaine de l’Aisne (APA), basée à Château-Thierry, a réalisé un projet d’accès à l’eau potable en République démocratique du Congo (RDC).
-
+    description: `Dans le cadre de ses actions de solidarité et de développement, l’Association Panafricaine de l’Aisne (APA), basée à Château-Thierry, a réalisé un projet d’accès à l’eau potable en République démocratique du Congo (RDC).
 Ce projet a consisté en l’installation de bornes-fontaines et de points d’adduction d’eau afin de faciliter l’accès à une eau propre et potable pour les populations locales.
-
 À travers cette initiative, l’association contribue à l’amélioration des conditions de vie des habitants, à la prévention des maladies liées à l’eau insalubre et au renforcement du bien-être des communautés bénéficiaires.
-
-Cette action témoigne de l’engagement de l’APA en faveur de la solidarité, de la coopération et du développement durable.",
+Cette action témoigne de l’engagement de l’APA en faveur de la solidarité, de la coopération et du développement durable.`,
     dossier: "photos/",
     medias: ["1.jpg", "2.jpg", "3.jpg"]
   }
