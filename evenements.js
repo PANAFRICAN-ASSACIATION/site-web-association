@@ -25,12 +25,12 @@ const EVENEMENTS = [
     medias: ["photo01.jpg", "photo02.jpg", "photo03.jpg"]
   },
   {
-    titre: "Titre de l’événement 3",
+    titre: "Construction de latrines dans une école en RDC",
     date: "2026-06-12",
-    lieu: "Château-Thierry",
-    description: "Description de l’événement 3.",
-    dossier: "evenements/evt3/",
-    medias: ["photo01.jpg", "photo02.jpg"]
+    lieu: "République Démocratique du CONGO",
+    description: `Dans le cadre de son engagement pour l'amélioration des conditions de vie et d'éducation, l'Association Panafricaine a mené une action de construction de latrines au sein d'une école en République démocratique du Congo (RDC). Cette initiative vise à offrir aux élèves un environnement scolaire plus sain, digne et favorable à leur réussite, tout en contribuant à l'amélioration de l'hygiène et de la santé en milieu scolaire.`,
+    dossier: "photo/",
+    medias: ["6.jpg", "7.jpg"]
   },
   {
     titre: "Borne-fontaine et points d'aductions d'eau en RDC",
