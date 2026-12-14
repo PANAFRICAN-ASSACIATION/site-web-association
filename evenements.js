@@ -37,8 +37,8 @@ const EVENEMENTS = [
     date: "2026-03-08",
     lieu: "Château-Thierry",
     description: "Description de l’événement 4.",
-    dossier: "phootos/",
-    medias: ["1.jpg", "2.jpg", "3.jpeg"]
+    dossier: "photos/",
+    medias: ["1.jpg", "2.jpg", "3.jpg"]
   }
 ];
 
