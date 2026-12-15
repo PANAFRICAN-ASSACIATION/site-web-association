@@ -36,7 +36,7 @@ button:hover{filter:brightness(.95)}
   <div class="label">Nous rejoindre</div>
   <h1>Formulaire de préadhésion</h1>
   <p class="lead">Remplissez ce formulaire pour manifester votre souhait de rejoindre l’association. Le bureau vous recontactera pour la suite.</p>
-  <form action="https://formspree.io/f/VOTRE_ID" method="POST">
+  <form id="preadhesion">
     <div class="row">
       <label>Nom<input name="nom" required></label>
       <label>Prénom<input name="prenom" required></label>
@@ -63,4 +63,19 @@ button:hover{filter:brightness(.95)}
   </form>
 </main>
 <footer class="foot"><div class="wrap">© 2026 Association Panafricaine · Ensemble, construisons l’avenir.</div></footer>
-</body></html>
+<script>
+var URL_FEUILLE = "https://script.google.com/macros/s/AKfycbzUDvr7l7uSlN8PBhdAjyyEHQFsx5Srxc_1-M9rSWd_0NmicWieUxRc2cLD662mzr3c6A/exec";
+document.getElementById("preadhesion").addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  var f = ev.target, b = f.querySelector("button");
+  b.disabled = true; b.textContent = "Envoi en cours…";
+  fetch(URL_FEUILLE, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) })
+    .then(function () {
+      f.innerHTML = "<h2 style='margin:0 0 8px'>Merci !</h2><p style='margin:0'>Votre préadhésion a bien été enregistrée. Le bureau vous recontactera.</p>";
+    })
+    .catch(function () {
+      b.disabled = false; b.textContent = "Envoyer ma préadhésion";
+      alert("L’envoi a échoué. Merci de réessayer.");
+    });
+});
+</script></body></html>
